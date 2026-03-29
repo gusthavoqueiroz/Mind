@@ -1,0 +1,62 @@
+:root {
+    --primary: #13678A;
+    --secondary: #45C4B0;
+    --accent: #9AEBA3;
+    --bg: #DAFDBA;
+    --text: #012030;
+}
+
+
+/* --Nav-- */
+nav img {
+    width: 100px;
+    height: auto;
+}
+
+
+/* --Body-- */
+body {
+    background-color:var(--bg);
+}
+
+
+/* --Button-- */
+.schedule .btn.btn-primary{
+    font-weight: bold;
+    background-color: var(--primary);
+    border-color: var(--primary); 
+}
+
+/* --Button-- AGENDAR */
+.schedule {
+    display: flex;
+    margin-top: 30px;
+    margin-right: 30%;
+    text-align: left;
+}
+
+.btn.btn-primary{
+    background-color: var(--primary);
+    border-color: var(--primary); 
+}
+
+.btn.btn-primary:hover {
+    background-color: var(--secondary);
+    border-color: var(--secondary); 
+}
+
+
+/* --Footer-- */
+footer {
+    text-align: center;
+    background-color: var(--text);
+    color: var(--bg);
+    padding: 30px;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+
+footer p {
+    margin-bottom: 0; 
+}
