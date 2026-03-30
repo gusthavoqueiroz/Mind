@@ -28,7 +28,7 @@
         <nav class="navbar navbar-expand-lg navbar-light">
             <a href="/" class="navbar-brand">
                 <!-- COLOCAR IMG -->
-                <img src="/img/logo-mente.jpeg" alt="Mind+">
+                <img src="/img/mind-Photoroom.png" alt="Mind+">
             </a>
 
             <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar"
@@ -37,7 +37,7 @@
             </button>
 
             <div class="collapse navbar-collapse" id="navbar">
-                <ul class="navbar-nav">
+                <ul class="navbar-nav ms-auto">
 
                     <!-- <li class="nav-item">
                 <a href="/" class="nav-link">Eventos</a>

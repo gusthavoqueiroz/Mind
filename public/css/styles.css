@@ -1,3 +1,9 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 :root {
     --primary: #13678A;
     --secondary: #45C4B0;
@@ -21,23 +27,37 @@ body {
 
 
 /* --Button-- */
-.schedule .btn.btn-primary{
-    font-weight: bold;
-    background-color: var(--primary);
-    border-color: var(--primary); 
+
+.botoes {
+    /* Permite organizar elementos em: linhas e colunas */
+    display: grid; 
+
+    /* Define 2 colunas:
+    1fr = 1 fração do espaço disponível
+    1fr 1fr = duas colunas iguais */
+    grid-template-columns: 1fr 1fr;
+
+    /* Espaço entre elementos */
+    gap: 15px; 
+
+    /* Largura máxima */
+    max-width: 400px; 
+
+    /* Margem cima e baixo / largura automática */
+    margin: 40px auto;
+} 
+
+.botoes .btn { 
+    width: 100%; 
+    padding: 15px; 
 }
 
-/* --Button-- AGENDAR */
-.schedule {
-    display: flex;
-    margin-top: 30px;
-    margin-right: 30%;
-    text-align: left;
-}
+
 
 .btn.btn-primary{
     background-color: var(--primary);
-    border-color: var(--primary); 
+    border-color: var(--primary);
+    margin: 15px;
 }
 
 .btn.btn-primary:hover {
